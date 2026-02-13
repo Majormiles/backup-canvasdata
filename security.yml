@@ -1,0 +1,19 @@
+production: &default
+  encryption_key: e9b5a055a66489467dfc6b75442d541bde4c968d0f9543a4a078fc5e48c5557a674378d63c23da855c7e3be2b8338e188408304a4ba447d3cb5c5bd9b022fc5b
+  jwt_encryption_keys:
+    - 05697c46bb998ab6009a54b94721ea4d3839602e57135251320830d92eb7668f
+  lti_iss: 'http://217.15.168.74'
+
+development:
+  <<: *default
+  encryption_key: facdd3a131ddd8988b14f6e4e01039c93cfa0160
+  previous_encryption_keys:
+    - 0610afc39c93010e4e6f41b8898ddd131a3ddcaf
+  jwt_encryption_keys:
+    - 68ddd5576efad4bc90eed3ab0543a1112b0f51ec9425573a80a96cbc4a9e12b6
+
+test:
+  <<: *default
+  encryption_key: facdd3a131ddd8988b14f6e4e01039c93cfa0160
+  jwt_encryption_keys:
+    - 68ddd5576efad4bc90eed3ab0543a1112b0f51ec9425573a80a96cbc4a9e12b6
